@@ -2,7 +2,7 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+    android:id="@+id/llMain"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity" >
@@ -13,7 +13,6 @@
         android:layout_weight="10" />
 
     <LinearLayout
-        android:id="@+id/llMain"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:layout_weight="80"
@@ -29,6 +28,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:onClick="alert"
             android:text="Press this for an alert" />
 
         <Space
@@ -41,6 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:onClick="alertMedia"
             android:text="Press this for an alert with media" />
 
         <Space
@@ -53,6 +54,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:onClick="alertMediaClose"
             android:text="Press this for an alert with media and a button" />
 
         <Space
@@ -65,6 +67,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:onClick="changeTwo"
             android:text="Press this for an alert that randomly changes the background color" />
 
         <Space
@@ -77,6 +80,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:onClick="changeThree"
             android:text="Press this for an alert that randomly changes the background color" />
 
         <Space
