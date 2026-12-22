@@ -28,7 +28,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="alert"
+            android:onClick="displayAlert"
             android:text="Press this for an alert" />
 
         <Space
@@ -41,7 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="alertMedia"
+            android:onClick="displayAlertMedia"
             android:text="Press this for an alert with media" />
 
         <Space
@@ -54,7 +54,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="alertMediaClose"
+            android:onClick="displayAlertMediaClose"
             android:text="Press this for an alert with media and a button" />
 
         <Space
@@ -67,7 +67,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="changeTwo"
+            android:onClick="displayChangeTwo"
             android:text="Press this for an alert that randomly changes the background color" />
 
         <Space
@@ -80,7 +80,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:onClick="changeThree"
+            android:onClick="displayChangeThree"
             android:text="Press this for an alert that randomly changes the background color" />
 
         <Space
