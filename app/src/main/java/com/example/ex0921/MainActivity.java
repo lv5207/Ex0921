@@ -15,6 +15,13 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import java.util.Random;
 
+/**
+ * Activity for showing various alert dialogs.
+ *
+ * @author Lavi Vainer
+ * @since 22/12/2027
+ * @version 1.0
+ */
 public class MainActivity extends AppCompatActivity {
     private LinearLayout llMain;
     private AlertDialog[] alerts;
@@ -28,6 +35,11 @@ public class MainActivity extends AppCompatActivity {
         alerts = new AlertDialog[]{null, null, null, null, null};
     }
 
+    /**
+     * Displays the main.xml file options menu in the res/menu folder.
+     * @param menu  The menu to display in.
+     * @return      True if the process of initializing the menu with the options in the aforementioned file was successful, false otherwise
+     */
     @Override
     public boolean onCreateOptionsMenu(Menu menu)
     {
@@ -35,6 +47,11 @@ public class MainActivity extends AppCompatActivity {
         return super.onCreateOptionsMenu(menu);
     }
 
+    /**
+     * Creates an intent if the user wants to go to CreditsActivity.
+     * @param item  The MenuItem selected in the options menu.
+     * @return      True if the MenuItem was handled, false otherwise
+     */
     @Override
     public boolean onOptionsItemSelected(@NonNull MenuItem item)
     {
@@ -49,6 +66,10 @@ public class MainActivity extends AppCompatActivity {
         return super.onOptionsItemSelected(item);
     }
 
+    /**
+     * Display the first type of alert with just a message
+     * @param view  The view which triggered the method
+     */
     public void displayAlert(View view)
     {
         if(alerts[0] == null)
@@ -61,6 +82,10 @@ public class MainActivity extends AppCompatActivity {
         alerts[0].show();
     }
 
+    /**
+     * Display the second type of alert with a message and an icon (media)
+     * @param view  The view which triggered the method
+     */
     public void displayAlertMedia(View view)
     {
         if(alerts[1] == null)
@@ -74,6 +99,10 @@ public class MainActivity extends AppCompatActivity {
         alerts[1].show();
     }
 
+    /**
+     * Display the third type of alert with a message, media and a closing button
+     * @param view  The view which triggered the method
+     */
     public void displayAlertMediaClose(View view)
     {
         if(alerts[2] == null)
@@ -94,6 +123,10 @@ public class MainActivity extends AppCompatActivity {
         alerts[2].show();
     }
 
+    /**
+     * Display the fourth type of alert two buttons: one to randomly change the background color and one to close the alert
+     * @param view  The view which triggered the method
+     */
     public void displayChangeTwo(View view)
     {
         if(alerts[3] == null)
@@ -121,6 +154,10 @@ public class MainActivity extends AppCompatActivity {
         alerts[3].show();
     }
 
+    /**
+     * Display the fourth type of alert two buttons: one to randomly change the background color, one to make it white and one to close the alert
+     * @param view  The view which triggered the method
+     */
     public void displayChangeThree(View view)
     {
         if(alerts[4] == null)
