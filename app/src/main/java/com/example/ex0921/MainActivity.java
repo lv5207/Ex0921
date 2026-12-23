@@ -193,6 +193,9 @@ public class MainActivity extends AppCompatActivity {
         alerts[4].show();
     }
 
+    /**
+     * Changes the background color to a random color
+     */
     public void changeBackgroundRandom()
     {
         Random random = new Random();
